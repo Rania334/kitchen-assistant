@@ -55,3 +55,7 @@ python -m evals.run --model claude-haiku-5-5
 This calls the real model. The tests use a scripted stand-in instead, so they check the app and not the model.
 
 MIT licence.
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
