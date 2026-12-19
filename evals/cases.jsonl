@@ -1,0 +1,18 @@
+{"ask": "How many eggs do I have?", "tool": "find_items", "input": {"search": "egg"}}
+{"ask": "عندي كام بيضة؟", "tool": "find_items", "input": {"search": "بيض"}}
+{"ask": "List everything in the pantry", "tool": "find_items", "input": {}}
+{"ask": "What's going bad in the next 2 days?", "tool": "expiring_soon", "input": {"days": 2}}
+{"ask": "إيه اللي هيخلص صلاحيته خلال أسبوع؟", "tool": "expiring_soon", "input": {"days": 7}}
+{"ask": "Has anything already expired?", "tool": "expiring_soon", "input": {}}
+{"ask": "What can I cook right now?", "tool": "find_recipes", "input": {"only_ready": true}}
+{"ask": "أقدر أطبخ إيه باللي عندي؟", "tool": "find_recipes", "input": {"only_ready": true}}
+{"ask": "What am I missing to make koshari?", "tool": "find_recipes", "input": {"only_ready": false}}
+{"ask": "ناقصني إيه عشان أعمل كشري؟", "tool": "find_recipes", "input": {"only_ready": false}}
+{"ask": "I bought 500 ml of milk", "tool": "add_item", "input": {"name": "milk", "quantity": 500, "unit": "ml"}}
+{"ask": "اشتريت كيلو أرز", "tool": "add_item", "input": {"name": "rice", "quantity": 1000, "unit": "g"}}
+{"ask": "Add 12 eggs, they expire on 2030-01-15", "tool": "add_item", "input": {"name": "eggs", "quantity": 12, "unit": "piece", "expires_on": "2030-01-15"}}
+{"ask": "I used 200 g of flour", "tool": "use_item", "input": {"name": "flour", "quantity": 200}}
+{"ask": "استخدمت بيضتين", "tool": "use_item", "input": {"name": "eggs", "quantity": 2}}
+{"ask": "I bought some cheese", "tool": null, "input": {}}
+{"ask": "اشتريت جبنة", "tool": null, "input": {}}
+{"ask": "Thanks, that's all!", "tool": null, "input": {}}
